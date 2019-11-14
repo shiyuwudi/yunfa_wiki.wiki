@@ -15,7 +15,7 @@
     1. [神仙打仗！Java之神(15年经验)大战Java之圣(13年经验)](Java之神大战Java之圣)
     1. [采访：贷款上班的测试小王的心路历程](test_engineer_xiao_wang)
     1. [一夜间主公司倾巢出动到沈阳出差上班，是一种怎样的体验？低成本是主要原因么？](beijing_stuffs)
-    1. [被吓走的前端？揭秘入职不久就闻风而逃的前端工程师的内幕](frightened_front_end_developer)
+    1. [被吓走的前端？揭秘入职不久就闻风而逃的前端工程师的内幕，到底是什么让一米九阳光大男孩瑟瑟发抖？！](frightened_front_end_developer)
 1. 人气项目
     1. [ATD-罚TD](atd)
     2. [CIC-CI罚](cic)
