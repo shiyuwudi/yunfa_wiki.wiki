@@ -3,13 +3,13 @@
 导览：
 1. 人物传记
     1. [Java之神](Java之神)
-    1. [HR之神-圣母玛利亮](HR之神)
+    1. [HR之神-圣母玛利亮](the_god_of_hr)
     1. [背锅之王-良罚哥](hua_ge)
     1. [背锅之神-斌哥](bin_ge)
-    1. [背锅之圣-老铁](lao_tie_god)
-    1. [红牛之神](红牛之神)
-    1. [出差开除哥](出差开除哥)
-    1. [羊毛哥](sheep_hair)
+    1. [背锅之圣-老铁](the_god_named_lao_tie)
+    1. [红牛之神](the_god_of_red_bull)
+    1. [出差开除哥](man_fired_on_business_tour)
+    1. [羊毛哥](sheep_hair_bro)
 1. 公司福利
     1. [金睛罚钱宝](金睛罚钱宝)
 1. 新手须知
