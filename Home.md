@@ -10,6 +10,8 @@
     1. [TODO: 红牛之神](the_god_of_red_bull)
     1. [TODO: 出差开除哥](man_fired_on_business_tour)
     1. [TODO: 羊毛哥](sheep_hair_bro)
+1. 专有名词：
+    1. [融合培训](free_training)
 1. 公司福利
     1. [金睛罚钱宝](金睛罚钱宝)
 1. 新手须知
