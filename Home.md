@@ -13,14 +13,14 @@
     1. [TODO: 出差开除哥](man_fired_on_business_tour)
     1. [TODO: 羊毛哥](sheep_hair_bro)
 1. 专有名词：
-    1. [融合培训](free_training)
+    1. [融合培训](融合培训)
 1. 公司福利
     1. [金睛罚钱宝](金睛罚钱宝)
 1. 新手须知
     1. [TODO: 你可以不写代码，但是必须要写文档，wiki！](docs_not_codes)
     1. [TODO: 论周报的重要性](weekly_report)
 1. 最新要闻
-    1. [北京最豪华宾馆(负20星级)，知道算你牛！](minus_20_hotel)
+    1. [北京最豪华宾馆(负20星级)，知道算你牛！](北京最豪华宾馆(负20星级)，知道算你牛！)
     1. [TODO: 震惊！公司一周内连发数条红头文件，目标直指加班费](连发红头)
     1. [TODO: 神仙打仗！Java之神(15年经验)大战Java之圣(13年经验)](Java之神大战Java之圣)
     1. [TODO: 采访：贷款上班的测试小王的心路历程](test_engineer_xiao_wang)
