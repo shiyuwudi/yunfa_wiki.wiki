@@ -6,7 +6,7 @@
 1. 为什么有的词条无法点击？
     1. 答：不能点击的表示词条还没创建或者正在完善。
 1. 图片怎么引用？
-    1. 答：将图片提交到本项目的master分支中的assets文件夹中。
+    1. 答：将图片提交到本项目的master分支中的[assets文件夹](https://github.com/shiyuwudi/yunfa_wiki/tree/master/assets)中，然后引用。
 
 导览：
 1. 人物传记
