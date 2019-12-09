@@ -8,7 +8,7 @@
 1. 图片怎么引用？
     1. 答：将图片提交到本项目的master分支中的[assets文件夹](https://github.com/shiyuwudi/yunfa_wiki/tree/master/assets)中，然后引用（图片引用格式为`![图片名称](图片链接)`）。
 
-导览：
+目录：
 1. 人物传记
     1. [Java之神](Java之神)
     1. [闻风而逃哥](闻风而逃哥)
